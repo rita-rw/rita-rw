@@ -2,7 +2,7 @@
 
 **Full-stack developer** in Malmö, Sweden. I work with TypeScript, React/Next.js, Node.js and PostgreSQL, and I also build smart contracts in Solidity.
 
-📍 Open to developer roles in **Malmö / Copenhagen / Lund**, on-site or hybrid.
+📍 Open to developer roles in **Malmö, Copenhagen and Lund**, on-site or hybrid.
 
 ### 🔒 Featured project: [StablePay](https://github.com/rita-rw/StablePay-Portfolio)
 A full-stack escrow app for freelance and B2B projects. A Next.js frontend, an Express + PostgreSQL backend and smart contracts on the Base blockchain work together: the buyer's money is locked per milestone and released when the work is approved.
