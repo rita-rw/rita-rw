@@ -17,5 +17,4 @@ NFT membership management with on-chain verification and wallet sign-in.
 - **Blockchain:** Solidity · Foundry · wagmi · viem
 
 
-### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/rita-wildrot-8137a7133/) 
+### 📫 Contact: [LinkedIn](https://www.linkedin.com/in/rita-wildrot-8137a7133/) 
