@@ -18,4 +18,4 @@ NFT membership management with on-chain verification and wallet sign-in.
 
 
 ### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/rita-wildrot-8137a7133/) · [rita.wildrot@gmail.com](mailto:rita.wildrot@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/rita-wildrot-8137a7133/) 
